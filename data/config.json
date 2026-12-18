@@ -1,0 +1,54 @@
+
+{
+  "version": 1,
+  "research": {
+	  "strategy": "single query per country",
+	  "max_query_length": 750,
+	  "require_source_evidence": true,
+	  "allow_unknown_values": true
+  },
+
+  "categories": {
+    "religion": {
+      "description": "Major religions and population shares, where available",
+      "search_keyword": "religion demographics"
+    },
+    "known_for": {
+      "description": "Notable cultural, historical, natural or economic characteristics",
+      "search_keyword": "one thing country known for"
+    },
+    "invention": {
+      "description": "Notable inventions or innovations originating in the country",
+      "search_keyword": "inventions"
+    },
+    "language": {
+      "description": "Official or nationally recognized languages",
+      "search_keyword": "Language"
+    },
+    "capital": {
+      "description": "Official capital city",
+      "search_keyword": "Capital"
+    },
+    "hdi": {
+      "description": "Human Development Index value, rank and reporting year",
+      "search_keyword": "HDI"
+    },
+    "currency": {
+      "description": "Official currency and ISO 4217 currency code",
+      "search_keyword": "currency"
+    },
+    "government": {
+      "description": "Current system and form of government",
+      "search_keyword": "government"
+    }
+  },
+
+
+
+  "query": {
+	  "template": "{country}: Religious demographics, one thing the country is known for, one thing country invented Prioritize authoritative sources, find data for each of these categories.",
+	  "field_separator": ",",
+	  "include_source_request": true
+  }
+}
+
